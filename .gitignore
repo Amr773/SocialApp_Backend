@@ -1,0 +1,7 @@
+node_modules/
+*.json
+socialapp-47640-firebase-adminsdk-fbsvc-70e05b493a.json
+.env
+.env.*
+dist/
+build/
